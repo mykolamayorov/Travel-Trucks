@@ -1,5 +1,4 @@
 import css from "./CampersNotFoundPage.module.css";
-import notFoundImage from "../../assets/img/not-found.png";
 import Container from "../../components/Container/Container";
 
 const CampersNotFoundPage = () => {

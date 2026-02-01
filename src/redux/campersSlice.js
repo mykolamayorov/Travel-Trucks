@@ -46,7 +46,7 @@ const campersSlice = createSlice({
           calculateHasNextPage(state);
         }
       })
-      .addCase(fetchCampers.rejected, (state, action) => {
+      .addCase(fetchCampers.rejected, (state) => {
         state.loading = false;
         state.error = true;
       })

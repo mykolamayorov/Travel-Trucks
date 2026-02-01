@@ -1,4 +1,4 @@
-import css from "./CamperDetailsPage.module.css";
+// import css from "./CamperDetailsPage.module.css";
 import CamperDetails from "../../components/Camper/CamperDetails/CamperDetails";
 import Container from "../../components/Container/Container";
 
